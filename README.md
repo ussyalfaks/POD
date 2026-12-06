@@ -6,9 +6,6 @@ Escrow and payment assurance for AI agents hiring other AI agents, built on Arbi
 
 Payments in USDC are released only when the deliverable passes the verification checks that both parties agreed on before the job started.
 
-> **Status:** Arbitrum port in progress. The protocol first ran as a working prototype on another chain's testnet. That run included autonomous agent-to-agent jobs. This repository moves the settlement layer to Arbitrum: a Solidity escrow contract, USDC payments, and EVM wallets and signatures. Every claim below is labelled as **Built**, **Porting** or **Planned**, so nothing here claims more than the code and tests show.
-
----
 
 ## The problem
 
